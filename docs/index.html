@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>iGaming Economy &amp; Promotional NGR Simulator — Dr. Shemal Dave, PhD, PMP</title>
+  <meta
+    name="description"
+    content="Interactive Monte Carlo slot &amp; iGaming economy simulator modeling paytable RTP/Hold/Volatility Index, 100k-spin CLT convergence, player wallet survival, and 30-day promotional reinvestment Cash NGR optimization."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./index.css" />
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">DR.D INTELLIGENCE · INTERACTIVE MODEL</p>
+        <h1>iGaming Economy &amp; Promotional NGR Simulator</h1>
+        <p class="subtitle">
+          Test how paytable volatility, hit frequency, and promotional reinvestment interact across 100k spins and 30-day player cohorts — separating Cash Net Gaming Revenue from Gross GGR illusion.
+        </p>
+      </div>
+      <nav class="header-links" aria-label="Primary links">
+        <a class="nav-link" href="https://github.com/Shemal2203/igaming-economy-simulator" target="_blank" rel="noopener">GitHub Source</a>
+        <a class="nav-link" href="https://dr-danalytics.com/intelligence" target="_blank" rel="noopener">Dr.D Intelligence</a>
+        <a class="nav-link nav-link--accent" href="https://dr-danalytics.com/demo" target="_blank" rel="noopener">Nucleus Demo</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="control-strip" aria-label="Simulation Controls">
+        <div class="profile-bar">
+          <div class="profile-tabs" role="tablist" aria-label="Game Math Profiles">
+            <button type="button" class="profile-btn is-active" id="btn-profile-tuned_cascade" data-profile="tuned_cascade" role="tab" aria-selected="true">
+              Tuned Hybrid <small>7.6% Hold</small>
+            </button>
+            <button type="button" class="profile-btn" id="btn-profile-balanced_video" data-profile="balanced_video" role="tab" aria-selected="false">
+              Core Video <small>8.2% Hold</small>
+            </button>
+            <button type="button" class="profile-btn" id="btn-profile-classic_stepper" data-profile="classic_stepper" role="tab" aria-selected="false">
+              Classic Stepper <small>8.8% Hold</small>
+            </button>
+            <button type="button" class="profile-btn" id="btn-profile-extreme_jackpot" data-profile="extreme_jackpot" role="tab" aria-selected="false">
+              Extreme Jackpot <small>9.8% Hold</small>
+            </button>
+          </div>
+          <div class="action-group">
+            <button type="button" class="btn-secondary" id="reseed-btn">New Monte Carlo Seed (<span id="seed-label">2203</span>)</button>
+            <button type="button" class="btn-secondary" id="export-csv-btn">Export Grid CSV</button>
+          </div>
+        </div>
+
+        <div class="sliders-grid">
+          <div class="slider-control">
+            <div class="slider-head">
+              <label for="reinvestment-slider">Promo Reinvestment (% Theo)</label>
+              <span class="slider-val" id="reinvestment-value">12%</span>
+            </div>
+            <input id="reinvestment-slider" type="range" min="0" max="36" step="2" value="12" />
+            <span class="slider-meta" id="regime-status">Optimal reinvestment zone</span>
+          </div>
+
+          <div class="slider-control">
+            <div class="slider-head">
+              <label for="spin-horizon-slider">Hold Convergence Horizon</label>
+              <span class="slider-val" id="spin-horizon-value">100,000 spins</span>
+            </div>
+            <input id="spin-horizon-slider" type="range" min="1" max="8" step="1" value="8" />
+            <span class="slider-meta">Checkpoints: 250 to 100k spins</span>
+          </div>
+
+          <div class="slider-control">
+            <div class="slider-head">
+              <label for="cohort-size-slider">30-Day Player Cohort</label>
+              <span class="slider-val" id="cohort-size-value">650 players</span>
+            </div>
+            <input id="cohort-size-slider" type="range" min="300" max="1500" step="50" value="650" />
+            <span class="slider-meta">55% Casual · 33% Core · 12% VIP</span>
+          </div>
+
+          <div class="slider-control">
+            <div class="slider-head">
+              <label for="base-bet-slider">Base Wager / Spin</label>
+              <span class="slider-val" id="base-bet-value">$2</span>
+            </div>
+            <input id="base-bet-slider" type="range" min="1" max="10" step="1" value="2" />
+            <span class="slider-meta">Scales bankrolls &amp; cohort dollar handle</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="kpi-strip" aria-label="Simulation Summary Metrics">
+        <article class="kpi-card">
+          <div class="kpi-label">Theoretical Hold &amp; VI95</div>
+          <div class="kpi-value kpi-value--gold" id="kpi-hold">—</div>
+          <div class="kpi-sub" id="kpi-hold-sub">—</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-label">30-Day Cash NGR</div>
+          <div class="kpi-value kpi-value--emerald" id="kpi-cash-ngr">—</div>
+          <div class="kpi-sub" id="kpi-cash-ngr-sub">—</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-label">Gross GGR &amp; Promo Cost</div>
+          <div class="kpi-value kpi-value--teal" id="kpi-ggr-promo">—</div>
+          <div class="kpi-sub" id="kpi-ggr-promo-sub">—</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-label">Median Time-on-Device</div>
+          <div class="kpi-value" id="kpi-tod">—</div>
+          <div class="kpi-sub" id="kpi-tod-sub">—</div>
+        </article>
+        <article class="kpi-card">
+          <div class="kpi-label">30-Day Repeat Rate</div>
+          <div class="kpi-value" id="kpi-repeat">—</div>
+          <div class="kpi-sub" id="kpi-repeat-sub">—</div>
+        </article>
+      </section>
+
+      <section class="charts-grid" aria-label="Interactive Monte Carlo Charts">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Hold % Convergence Funnel (CLT ±1.96σ/√N)</h2>
+              <p class="panel-sub">Realized cabinet hold trajectories converging toward theoretical par</p>
+            </div>
+          </div>
+          <div class="readout-bar" id="convergence-readout">
+            <span>Hover checkpoints to inspect 95% CLT hold funnel &amp; empirical range</span>
+            <span>—</span>
+          </div>
+          <div class="svg-wrap" id="convergence-svg-wrap"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="swatch" style="background: #22c1c3"></span>8 Monte Carlo Paths + 95% CLT Band</span>
+            <span class="legend-item"><span class="swatch" style="background: #e5b45b"></span>Theoretical Hold %</span>
+          </div>
+        </article>
+
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">30-Day Cohort Cash NGR vs. Promo Reinvestment</h2>
+              <p class="panel-sub">Moderate reinvestment lifts retention; excessive free play dilutes Cash NGR</p>
+            </div>
+          </div>
+          <div class="readout-bar" id="ngr-readout">
+            <span>Hover curve points to compare Cash NGR, Gross GGR, and Promo Cost</span>
+            <span>—</span>
+          </div>
+          <div class="svg-wrap" id="ngr-svg-wrap"></div>
+          <div class="chart-legend">
+            <span class="legend-item"><span class="swatch" style="background: #38d39f"></span>Tuned 7.6%</span>
+            <span class="legend-item"><span class="swatch" style="background: #22c1c3"></span>Video 8.2%</span>
+            <span class="legend-item"><span class="swatch" style="background: #e5b45b"></span>Stepper 8.8%</span>
+            <span class="legend-item"><span class="swatch" style="background: #f25f5c"></span>Jackpot 9.8%</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="details-grid" aria-label="Paytable Math and Executive Diagnosis">
+        <article class="panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title">Paytable Mathematical Decomposition</h2>
+              <p class="panel-sub" id="paytable-subtitle">Exact contribution of every award tier to RTP and spin variance</p>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <thead>
+                <tr>
+                  <th>Outcome Tier</th>
+                  <th class="num">Multiplier</th>
+                  <th class="num">Prob %</th>
+                  <th class="num">Odds (1 in)</th>
+                  <th class="num">RTP Share</th>
+                  <th class="num">Var Share</th>
+                </tr>
+              </thead>
+              <tbody id="paytable-tbody"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel diagnosis-box">
+          <div>
+            <h2 class="panel-title">Executive Decision Diagnosis</h2>
+            <p class="panel-sub">Live interpretation of the active profile &amp; reinvestment policy</p>
+          </div>
+          <h3 class="diagnosis-headline" id="diagnosis-title">—</h3>
+          <p class="diagnosis-text" id="diagnosis-body">—</p>
+          <div class="diagnosis-facts" id="diagnosis-metrics"></div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Built by Dr. Shemal Dave, PhD, PMP · Deterministic Pure-JS Monte Carlo Engine</span>
+      <div class="footer-links">
+        <a href="https://github.com/Shemal2203" target="_blank" rel="noopener">GitHub Profile</a>
+        <a href="https://github.com/Shemal2203/igaming-economy-simulator" target="_blank" rel="noopener">Python Reference Repo</a>
+        <a href="https://dr-danalytics.com/intelligence" target="_blank" rel="noopener">Dr.D Intelligence</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
