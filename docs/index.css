@@ -47,7 +47,61 @@ a:hover {
 .app-shell {
   max-width: 1320px;
   margin: 0 auto;
-  padding: 24px 24px 48px;
+  padding: 20px 24px 48px;
+}
+
+/* Suite Navigation Bar */
+.suite-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 14px;
+  padding: 10px 14px;
+  margin-bottom: 18px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.suite-brand {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.suite-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.suite-link {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-input);
+  color: var(--text-secondary);
+  font-size: 0.77rem;
+  font-weight: 600;
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.suite-link:hover {
+  text-decoration: none;
+  background: var(--bg-elevated);
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.suite-link.is-current {
+  background: var(--bg-elevated);
+  border-color: var(--gold);
+  color: var(--text-primary);
 }
 
 /* Header */
