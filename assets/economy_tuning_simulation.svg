@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" role="img" aria-label="iGaming Economy Hold Convergence and 30-Day Cohort NGR Optimization">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1628"/>
+      <stop offset="100%" stop-color="#0D1D35"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="920" height="420" rx="12" fill="url(#bgGrad)" stroke="#1E3454" stroke-width="1.5"/>
+  <rect x="24" y="20" width="4" height="36" rx="2" fill="#E5B45B"/>
+  <text x="38" y="36" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">iGaming Economy Simulator: Hold Volatility &amp; NGR Tuning</text>
+  <text x="38" y="54" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5">Monte Carlo spin engine · 4 paytable profiles · 30-day cohort retention &amp; promo concavity</text>
+  <rect x="646" y="22" width="250" height="28" rx="14" fill="#10203A" stroke="#38D39F" stroke-width="1"/>
+  <text x="771" y="40" text-anchor="middle" fill="#38D39F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700">Optimal 30d NGR: +110.8% vs. High-Vol Base</text>
+  <rect x="24" y="72" width="448" height="310" rx="8" fill="#10203A" stroke="#1D3251" stroke-width="1"/>
+  <text x="40" y="95" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Hold % Convergence Funnel (250 → 100k Spins)</text>
+  <text x="40" y="112" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">Tuned Hybrid (7.60% Theo Hold · VI 6.95) · ±1.96σ/√N CLT Band</text>
+  <line x1="60" y1="307.4" x2="456" y2="307.4" stroke="#1D3251" stroke-width="1"/>
+  <text x="54" y="310.4" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">-30%</text>
+  <line x1="60" y1="266.1" x2="456" y2="266.1" stroke="#1D3251" stroke-width="1"/>
+  <text x="54" y="269.1" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">-10%</text>
+  <line x1="60" y1="224.9" x2="456" y2="224.9" stroke="#1D3251" stroke-width="1"/>
+  <text x="54" y="227.9" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">10%</text>
+  <line x1="60" y1="183.6" x2="456" y2="183.6" stroke="#1D3251" stroke-width="1"/>
+  <text x="54" y="186.6" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">30%</text>
+  <line x1="60" y1="142.4" x2="456" y2="142.4" stroke="#1D3251" stroke-width="1"/>
+  <text x="54" y="145.4" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">50%</text>
+  <text x="60.0" y="343" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">250</text>
+  <text x="151.6" y="343" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">1k</text>
+  <text x="258.0" y="343" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">5k</text>
+  <text x="364.4" y="343" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">25k</text>
+  <text x="456.0" y="343" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">100k</text>
+  <polygon points="60.0,139.2 151.6,184.5 212.2,201.2 258.0,209.6 303.8,215.5 364.4,220.8 410.2,223.4 456.0,225.3 456.0,234.4 410.2,236.2 364.4,238.9 303.8,244.2 258.0,250.1 212.2,258.5 151.6,275.1 60.0,320.4" fill="#22C1C3" opacity="0.16"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="1.2" opacity="0.72" points="60.0,207.6 151.6,211.0 212.2,214.7 258.0,226.7 303.8,223.8 364.4,222.4 410.2,223.5 456.0,227.3"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="1.2" opacity="0.72" points="60.0,226.6 151.6,212.6 212.2,219.6 258.0,225.7 303.8,219.4 364.4,223.9 410.2,230.4 456.0,227.6"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="1.2" opacity="0.72" points="60.0,218.4 151.6,240.4 212.2,235.9 258.0,235.5 303.8,229.6 364.4,227.8 410.2,227.6 456.0,230.3"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="1.2" opacity="0.72" points="60.0,221.4 151.6,231.2 212.2,241.2 258.0,237.1 303.8,235.7 364.4,226.3 410.2,227.5 456.0,229.4"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="1.2" opacity="0.72" points="60.0,242.8 151.6,205.7 212.2,226.4 258.0,223.0 303.8,224.8 364.4,225.1 410.2,227.4 456.0,228.6"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="1.2" opacity="0.72" points="60.0,290.1 151.6,237.5 212.2,238.1 258.0,233.5 303.8,233.8 364.4,227.9 410.2,228.6 456.0,233.2"/>
+  <line x1="60" y1="229.8" x2="456" y2="229.8" stroke="#E5B45B" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <text x="452" y="223.8" text-anchor="end" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">Theo Hold 7.60%</text>
+  <text x="40" y="368" fill="#A9BCD6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">100k-spin empirical mean: 7.49% (CLT 95%: 5.40%–9.80%)</text>
+  <rect x="488" y="72" width="408" height="310" rx="8" fill="#10203A" stroke="#1D3251" stroke-width="1"/>
+  <text x="504" y="95" fill="#F4F7FB" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700">30-Day Cohort Cash NGR vs. Promo Reinvestment</text>
+  <text x="504" y="112" fill="#8FA6C6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5">650-player cohorts · Free-play lifts repeat visits until subsidy erodes NGR</text>
+  <line x1="538" y1="308.0" x2="872" y2="308.0" stroke="#1D3251" stroke-width="1"/>
+  <text x="532" y="311.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">$30k</text>
+  <line x1="538" y1="249.3" x2="872" y2="249.3" stroke="#1D3251" stroke-width="1"/>
+  <text x="532" y="252.3" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">$61k</text>
+  <line x1="538" y1="188.7" x2="872" y2="188.7" stroke="#1D3251" stroke-width="1"/>
+  <text x="532" y="191.7" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">$92k</text>
+  <line x1="538" y1="130.0" x2="872" y2="130.0" stroke="#1D3251" stroke-width="1"/>
+  <text x="532" y="133.0" text-anchor="end" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">$123k</text>
+  <text x="538.0" y="323" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">0%</text>
+  <text x="600.6" y="323" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">6%</text>
+  <text x="663.2" y="323" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">12%</text>
+  <text x="725.9" y="323" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">18%</text>
+  <text x="798.9" y="323" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">25%</text>
+  <text x="872.0" y="323" text-anchor="middle" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">32%</text>
+  <polyline fill="none" stroke="#38D39F" stroke-width="2.5" points="538.0,190.2 600.6,176.5 663.2,160.7 725.9,172.3 798.9,185.2 872.0,185.2"/>
+  <circle cx="538.0" cy="190.2" r="2.8" fill="#38D39F" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="600.6" cy="176.5" r="2.8" fill="#38D39F" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="663.2" cy="160.7" r="5.0" fill="#E5B45B" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="725.9" cy="172.3" r="2.8" fill="#38D39F" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="798.9" cy="185.2" r="2.8" fill="#38D39F" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="872.0" cy="185.2" r="2.8" fill="#38D39F" stroke="#0B1628" stroke-width="1"/>
+  <polyline fill="none" stroke="#22C1C3" stroke-width="1.8" points="538.0,197.0 600.6,162.7 663.2,173.1 725.9,183.6 798.9,205.1 872.0,211.4"/>
+  <circle cx="538.0" cy="197.0" r="2.8" fill="#22C1C3" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="600.6" cy="162.7" r="2.8" fill="#22C1C3" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="663.2" cy="173.1" r="2.8" fill="#22C1C3" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="725.9" cy="183.6" r="2.8" fill="#22C1C3" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="798.9" cy="205.1" r="2.8" fill="#22C1C3" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="872.0" cy="211.4" r="2.8" fill="#22C1C3" stroke="#0B1628" stroke-width="1"/>
+  <polyline fill="none" stroke="#E5B45B" stroke-width="1.6" points="538.0,244.6 600.6,234.1 663.2,219.1 725.9,228.5 798.9,244.0 872.0,249.0"/>
+  <circle cx="538.0" cy="244.6" r="2.8" fill="#E5B45B" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="600.6" cy="234.1" r="2.8" fill="#E5B45B" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="663.2" cy="219.1" r="2.8" fill="#E5B45B" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="725.9" cy="228.5" r="2.8" fill="#E5B45B" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="798.9" cy="244.0" r="2.8" fill="#E5B45B" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="872.0" cy="249.0" r="2.8" fill="#E5B45B" stroke="#0B1628" stroke-width="1"/>
+  <polyline fill="none" stroke="#F25F5C" stroke-width="1.6" points="538.0,268.1 600.6,256.9 663.2,241.3 725.9,262.4 798.9,278.1 872.0,300.2"/>
+  <circle cx="538.0" cy="268.1" r="2.8" fill="#F25F5C" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="600.6" cy="256.9" r="2.8" fill="#F25F5C" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="663.2" cy="241.3" r="2.8" fill="#F25F5C" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="725.9" cy="262.4" r="2.8" fill="#F25F5C" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="798.9" cy="278.1" r="2.8" fill="#F25F5C" stroke="#0B1628" stroke-width="1"/>
+  <circle cx="872.0" cy="300.2" r="2.8" fill="#F25F5C" stroke="#0B1628" stroke-width="1"/>
+  <rect x="599.2" y="134.7" width="128" height="17" rx="4" fill="#0B1628" stroke="#E5B45B" stroke-width="0.9"/>
+  <text x="663.2" y="146.2" text-anchor="middle" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">Peak @ 12%: $106.9k</text>
+  <circle cx="504" cy="340" r="3.5" fill="#38D39F"/>
+  <text x="511" y="343" fill="#A9BCD6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">Tuned 7.6%</text>
+  <circle cx="600" cy="340" r="3.5" fill="#22C1C3"/>
+  <text x="607" y="343" fill="#A9BCD6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">Video 8.2%</text>
+  <circle cx="696" cy="340" r="3.5" fill="#E5B45B"/>
+  <text x="703" y="343" fill="#A9BCD6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">Stepper 8.8%</text>
+  <circle cx="792" cy="340" r="3.5" fill="#F25F5C"/>
+  <text x="799" y="343" fill="#A9BCD6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="9.5">Jackpot 9.8%</text>
+  <text x="504" y="368" fill="#38D39F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Median Time-on-Device +225% · Early Bust -10.0 pts</text>
+  <text x="24" y="403" fill="#6F86A6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10">Pure Python 3.12 Monte Carlo Slot &amp; iGaming Economy Engine · Seed 2203 · Shemal Dave, PhD, PMP</text>
+  <text x="896" y="403" text-anchor="end" fill="#E5B45B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10" font-weight="600">dr-danalytics.com/intelligence</text>
+</svg>

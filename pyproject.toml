@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "igaming-economy-simulator"
+version = "1.0.0"
+description = "Monte Carlo iGaming & slot economy simulator: RTP decomposition, volatility index, player wallet survival, and promotional NGR optimization."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Shemal Dave, PhD, PMP", email = "shemal@dr-danalytics.com" }]
+dependencies = []
+
+[project.scripts]
+economy-sim = "economy_sim.optimizer:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
