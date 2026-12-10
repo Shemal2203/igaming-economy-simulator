@@ -1,9 +1,12 @@
 # iGaming Economy & Retention Simulator
 
 [![CI](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Shemal2203/igaming-economy-simulator/actions/workflows/ci.yml)
+[![Live Web Simulator](https://img.shields.io/badge/Live%20Web%20Simulator-Launch%20Interactive%20App-38D39F?style=flat-square)](https://shemal2203.github.io/igaming-economy-simulator/)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12%20Stdlib-306998?style=flat-square&logo=python&logoColor=white)
 ![Monte Carlo](https://img.shields.io/badge/Simulation-Monte%20Carlo%20%2B%20CLT-176A73?style=flat-square)
 ![License MIT](https://img.shields.io/badge/License-MIT-E5B45B?style=flat-square)
+
+> **[Launch the Live Interactive Simulator →](https://shemal2203.github.io/igaming-economy-simulator/)** — Adjust math profiles, promo reinvestment (`0%–36%`), spin horizon, and cohort mix directly in your browser.
 
 > **Economic Principle:** *Higher theoretical hold does not maximize Cash NGR. Excessive volatility causes early player bust-outs, while unchecked promotional free play inflates Gross GGR even as it erodes Cash Net Gaming Revenue.*
 
